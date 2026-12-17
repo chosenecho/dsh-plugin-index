@@ -27,8 +27,8 @@
 
 各插件保持独立仓库和发布周期。本仓库提供系列介绍、官方格式的 index.json 和索引发布配置。
 
-索引固定到插件版本对应的完整 Git 提交 SHA。维护者更新时核对版本、Release、提交 SHA 和 Harness 兼容声明。Harness 校验索引结构，但不会替索引作者核实插件声明。
+## 自动同步
 
-## Release metadata note
+GitHub Actions 每小时第 17、47 分钟检查已收录仓库的 main 分支。发布时将完整产物与更高的正式版号一起推送，工作流会读取 package.json，核对名称、版本与 Harness 兼容声明，保留历史并固定新版本的完整提交 SHA。同版本、降级和预发布版本会跳过。新插件需先手动登记一次。
 
-The v0.1.1 tag currently present in dsh-drawing points to package metadata that still declares version 0.1.0. To keep the index version consistent with the package, this index currently offers 0.1.0 at its matching tag. This is why the index pins dsh-drawing v0.1.0 at the matching commit.
+需要立即同步时，在 Actions → Sync plugin index 中选择 Run workflow。GitHub 定时任务可能延迟，公开仓库长时间无活动时可能需要重新启用。同步只更新目录，已安装插件由用户决定何时升级。
