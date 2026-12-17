@@ -1,0 +1,159 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "repository": {
+        "url": "https://github.com/ChosenEcho/dsh-writing"
+      },
+      "homepage": "https://github.com/ChosenEcho/dsh-writing#readme",
+      "author": "ChosenEcho",
+      "versions": [
+        {
+          "publishTimestamp": 1797523200,
+          "source": {
+            "commit": "929bd1732cd498af56c91e96619aacd0298c1207",
+            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "type": "git"
+          },
+          "version": "0.3.0",
+          "engines": {
+            "dsh": ">=0.3.0"
+          }
+        }
+      ],
+      "description": {
+        "zh": "通过对话共同创作和修改文稿",
+        "en": "Write and revise documents through conversation"
+      },
+      "title": {
+        "zh": "一起写作",
+        "en": "Together Writing"
+      },
+      "name": "dsh-writing"
+    },
+    {
+      "repository": {
+        "url": "https://github.com/ChosenEcho/dsh-reading"
+      },
+      "homepage": "https://github.com/ChosenEcho/dsh-reading#readme",
+      "author": "ChosenEcho",
+      "versions": [
+        {
+          "publishTimestamp": 1797523200,
+          "source": {
+            "commit": "d651ca2906ac24dcbdce0db90f2763b5c296b36c",
+            "url": "https://github.com/ChosenEcho/dsh-reading",
+            "type": "git"
+          },
+          "version": "0.1.0",
+          "engines": {
+            "dsh": ">=0.3.0"
+          }
+        }
+      ],
+      "description": {
+        "zh": "阅读、定位内容并讨论文本",
+        "en": "Read, locate passages, and discuss texts"
+      },
+      "title": {
+        "zh": "一起阅读",
+        "en": "Together Reading"
+      },
+      "name": "dsh-reading"
+    },
+    {
+      "repository": {
+        "url": "https://github.com/ChosenEcho/dsh-drawing"
+      },
+      "homepage": "https://github.com/ChosenEcho/dsh-drawing#readme",
+      "author": "ChosenEcho",
+      "versions": [
+        {
+          "publishTimestamp": 1797523200,
+          "source": {
+            "commit": "c67c0be7da8fa3f73dfaca794eb509211b30c888",
+            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "type": "git"
+          },
+          "version": "0.1.0",
+          "engines": {
+            "dsh": ">=0.3.0"
+          }
+        }
+      ],
+      "description": {
+        "zh": "用自然语言共同创作和编辑图形",
+        "en": "Create and edit drawings with natural language"
+      },
+      "title": {
+        "zh": "一起画画",
+        "en": "Together Drawing"
+      },
+      "name": "dsh-drawing"
+    },
+    {
+      "repository": {
+        "url": "https://github.com/ChosenEcho/dsh-pdf-index"
+      },
+      "homepage": "https://github.com/ChosenEcho/dsh-pdf-index#readme",
+      "author": "ChosenEcho",
+      "versions": [
+        {
+          "publishTimestamp": 1797523200,
+          "source": {
+            "commit": "c5ad63220843b277a64dcc9f93e16b4603d3c806",
+            "url": "https://github.com/ChosenEcho/dsh-pdf-index",
+            "type": "git"
+          },
+          "version": "0.1.0",
+          "engines": {
+            "dsh": ">=0.3.0"
+          }
+        }
+      ],
+      "description": {
+        "zh": "发现和打开 PDF 文档",
+        "en": "Find and open PDF documents"
+      },
+      "title": {
+        "zh": "PDF 入口索引",
+        "en": "PDF Index"
+      },
+      "name": "dsh-pdf-index"
+    },
+    {
+      "repository": {
+        "url": "https://github.com/ChosenEcho/dsh-explore"
+      },
+      "homepage": "https://github.com/ChosenEcho/dsh-explore#readme",
+      "author": "ChosenEcho",
+      "versions": [
+        {
+          "publishTimestamp": 1797523200,
+          "source": {
+            "commit": "cf9779a166fdc03e23052b6338b415ba8c2c7d52",
+            "url": "https://github.com/ChosenEcho/dsh-explore",
+            "type": "git"
+          },
+          "version": "0.5.0",
+          "engines": {
+            "dsh": ">=0.3.0"
+          }
+        }
+      ],
+      "description": {
+        "zh": "个人记忆、活动引导与跨会话接续",
+        "en": "Personal memory, activity guidance, and cross-session continuity"
+      },
+      "title": {
+        "zh": "一起探索",
+        "en": "Together Explore"
+      },
+      "name": "dsh-explore"
+    }
+  ],
+  "title": {
+    "zh": "一起试试",
+    "en": "Together With Me"
+  }
+}
