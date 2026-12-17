@@ -9,6 +9,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "publishTimestamp": 1797507251,
+          "source": {
+            "commit": "3c001575d15eedc3d8c08d480950d5ad7df251cd",
+            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "type": "git"
+          },
+          "version": "0.3.1",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "publishTimestamp": 1797523200,
           "source": {
             "commit": "91748139a6c2f7b9871dbfc8893c008f559c194a",
@@ -39,6 +51,18 @@
       "homepage": "https://github.com/ChosenEcho/dsh-reading#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "publishTimestamp": 1797507251,
+          "source": {
+            "commit": "09b6d3578f2da33590cb87596bc992fd11d2a05d",
+            "url": "https://github.com/ChosenEcho/dsh-reading",
+            "type": "git"
+          },
+          "version": "0.1.1",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
         {
           "publishTimestamp": 1797523200,
           "source": {
@@ -71,6 +95,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "publishTimestamp": 1797507251,
+          "source": {
+            "commit": "2f933dbe06a47c7631f95b31c6e2d5acf43f3564",
+            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "type": "git"
+          },
+          "version": "0.1.1",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "publishTimestamp": 1797523200,
           "source": {
             "commit": "0d3597b9f8bc7ef5fd486b1b674230b62e7b13b6",
@@ -102,6 +138,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "publishTimestamp": 1797507251,
+          "source": {
+            "commit": "4242e79c1f321451090436006ed524c925d1a735",
+            "url": "https://github.com/ChosenEcho/dsh-pdf-index",
+            "type": "git"
+          },
+          "version": "0.1.1",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "publishTimestamp": 1797523200,
           "source": {
             "commit": "e082e976a7d9c1e482dc773d163ae9eec14c5ab4",
@@ -132,6 +180,18 @@
       "homepage": "https://github.com/ChosenEcho/dsh-explore#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "publishTimestamp": 1797507251,
+          "source": {
+            "commit": "a3ca75decc3d89836a29e32c35aa5b3fd3981601",
+            "url": "https://github.com/ChosenEcho/dsh-explore",
+            "type": "git"
+          },
+          "version": "0.5.1",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
         {
           "publishTimestamp": 1797523200,
           "source": {
