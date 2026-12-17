@@ -28,3 +28,8 @@
 ## Release metadata note
 
 The v0.1.1 tag currently present in dsh-drawing points to package metadata that still declares version 0.1.0. To keep the index version consistent with the package, this index currently offers 0.1.0 at its matching tag. This is why the index pins dsh-drawing v0.1.0 at the matching commit.
+
+## Icon assets
+
+The index references the SVG icon in each plugin repository. Matching copies in icons/ are retained for visual review and historical comparison. All five icons use transparent backgrounds and the same fixed color palette across light and dark themes.
+
