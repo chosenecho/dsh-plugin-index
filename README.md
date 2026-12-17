@@ -13,6 +13,10 @@
 
 ## 插件矩阵
 
+![一起写作、一起阅读、一起画画、PDF 入口索引和一起探索的图标原稿](icons/source.png)
+
+五个插件共用原稿下排的配色。索引读取各仓库的透明 PNG，深浅主题使用同一份文件。
+
 | 插件 | 方向 | 仓库 |
 | --- | --- | --- |
 | 一起写作 | 写作与编辑 | [dsh-writing](https://github.com/ChosenEcho/dsh-writing) |
@@ -28,8 +32,3 @@
 ## Release metadata note
 
 The v0.1.1 tag currently present in dsh-drawing points to package metadata that still declares version 0.1.0. To keep the index version consistent with the package, this index currently offers 0.1.0 at its matching tag. This is why the index pins dsh-drawing v0.1.0 at the matching commit.
-
-## Icon assets
-
-The index references the SVG icon in each plugin repository. Matching copies in icons/ are retained for visual review and historical comparison. All five icons use transparent backgrounds and the same fixed color palette across light and dark themes.
-
