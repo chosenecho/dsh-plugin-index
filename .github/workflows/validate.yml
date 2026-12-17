@@ -11,4 +11,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: npx --yes @deepseek-ai/dsh-plugin-market-generator validate index.json
+      - run: npm install --no-save --ignore-scripts @deepseek-ai/dsh-plugin-market-index@0.3.0-rc.3
+      - run: node --input-type=module -e 'import fs from "node:fs"; import {parseMarketIndex} from "@deepseek-ai/dsh-plugin-market-index"; parseMarketIndex(JSON.parse(fs.readFileSync("index.json", "utf8")), "https://example.test/index.json"); console.log("Index valid")'
