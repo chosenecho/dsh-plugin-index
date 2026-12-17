@@ -27,4 +27,4 @@
 
 ## Release metadata note
 
-The v0.1.1 tag currently present in dsh-drawing points to package metadata that still declares version 0.1.0. To keep the index version consistent with the package, this index currently offers 0.1.0 at its matching tag. Correct the package version and publish a matching tag before changing the index entry.
+The v0.1.1 tag currently present in dsh-drawing points to package metadata that still declares version 0.1.0. To keep the index version consistent with the package, this index currently offers 0.1.0 at its matching tag. This is why the index pins dsh-drawing v0.1.0 at the matching commit.
