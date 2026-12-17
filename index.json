@@ -9,6 +9,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "publishTimestamp": 1797508858,
+          "source": {
+            "commit": "8686490c64a85601f1bed56712ab1423f8c7ee4d",
+            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "type": "git"
+          },
+          "version": "0.3.2",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "publishTimestamp": 1797507251,
           "source": {
             "commit": "3c001575d15eedc3d8c08d480950d5ad7df251cd",
@@ -51,6 +63,18 @@
       "homepage": "https://github.com/ChosenEcho/dsh-reading#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "publishTimestamp": 1797508858,
+          "source": {
+            "commit": "10e8060686bb9fa6eea0904021612bf1d7f4dd38",
+            "url": "https://github.com/ChosenEcho/dsh-reading",
+            "type": "git"
+          },
+          "version": "0.1.2",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
         {
           "publishTimestamp": 1797507251,
           "source": {
@@ -95,6 +119,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "publishTimestamp": 1797508858,
+          "source": {
+            "commit": "c1a303384b48ff750228b9bc8c21691831f2a698",
+            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "type": "git"
+          },
+          "version": "0.1.2",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "publishTimestamp": 1797507251,
           "source": {
             "commit": "2f933dbe06a47c7631f95b31c6e2d5acf43f3564",
@@ -137,6 +173,18 @@
       "homepage": "https://github.com/ChosenEcho/dsh-pdf-index#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "publishTimestamp": 1797508858,
+          "source": {
+            "commit": "ad5b52dc522e204e02f6902c8adc031d4311befe",
+            "url": "https://github.com/ChosenEcho/dsh-pdf-index",
+            "type": "git"
+          },
+          "version": "0.1.2",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
         {
           "publishTimestamp": 1797507251,
           "source": {
