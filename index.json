@@ -143,6 +143,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "publishTimestamp": 1797512032,
+          "source": {
+            "commit": "ac1720ca40f7dec03bd2b8fbc96a3d8eb7b47c98",
+            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "type": "git"
+          },
+          "version": "0.2.0",
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "publishTimestamp": 1797511853,
           "source": {
             "commit": "2fec650f151329fefab200e1c141afc837f43085",
