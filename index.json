@@ -11,7 +11,7 @@
         {
           "publishTimestamp": 1797523200,
           "source": {
-            "commit": "929bd1732cd498af56c91e96619aacd0298c1207",
+            "commit": "91748139a6c2f7b9871dbfc8893c008f559c194a",
             "url": "https://github.com/ChosenEcho/dsh-writing",
             "type": "git"
           },
@@ -42,7 +42,7 @@
         {
           "publishTimestamp": 1797523200,
           "source": {
-            "commit": "d651ca2906ac24dcbdce0db90f2763b5c296b36c",
+            "commit": "88de126aac7c506a40455ff4e45fa0f0143062d1",
             "url": "https://github.com/ChosenEcho/dsh-reading",
             "type": "git"
           },
@@ -73,7 +73,7 @@
         {
           "publishTimestamp": 1797523200,
           "source": {
-            "commit": "c67c0be7da8fa3f73dfaca794eb509211b30c888",
+            "commit": "0d3597b9f8bc7ef5fd486b1b674230b62e7b13b6",
             "url": "https://github.com/ChosenEcho/dsh-drawing",
             "type": "git"
           },
@@ -104,7 +104,7 @@
         {
           "publishTimestamp": 1797523200,
           "source": {
-            "commit": "c5ad63220843b277a64dcc9f93e16b4603d3c806",
+            "commit": "e082e976a7d9c1e482dc773d163ae9eec14c5ab4",
             "url": "https://github.com/ChosenEcho/dsh-pdf-index",
             "type": "git"
           },
@@ -135,7 +135,7 @@
         {
           "publishTimestamp": 1797523200,
           "source": {
-            "commit": "cf9779a166fdc03e23052b6338b415ba8c2c7d52",
+            "commit": "8e230bcb7f84bd279773016c5af1cc47eb7d006a",
             "url": "https://github.com/ChosenEcho/dsh-explore",
             "type": "git"
           },
