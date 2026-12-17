@@ -29,7 +29,8 @@
         "zh": "一起写作",
         "en": "Together Writing"
       },
-      "name": "dsh-writing"
+      "name": "dsh-writing",
+      "icon": "icons/dsh-writing.svg"
     },
     {
       "repository": {
@@ -59,7 +60,8 @@
         "zh": "一起阅读",
         "en": "Together Reading"
       },
-      "name": "dsh-reading"
+      "name": "dsh-reading",
+      "icon": "icons/dsh-reading.svg"
     },
     {
       "repository": {
@@ -89,7 +91,8 @@
         "zh": "一起画画",
         "en": "Together Drawing"
       },
-      "name": "dsh-drawing"
+      "name": "dsh-drawing",
+      "icon": "icons/dsh-drawing.svg"
     },
     {
       "repository": {
@@ -119,7 +122,8 @@
         "zh": "PDF 入口索引",
         "en": "PDF Index"
       },
-      "name": "dsh-pdf-index"
+      "name": "dsh-pdf-index",
+      "icon": "icons/dsh-pdf-index.svg"
     },
     {
       "repository": {
@@ -149,7 +153,8 @@
         "zh": "一起探索",
         "en": "Together Explore"
       },
-      "name": "dsh-explore"
+      "name": "dsh-explore",
+      "icon": "icons/dsh-explore.svg"
     }
   ],
   "title": {
