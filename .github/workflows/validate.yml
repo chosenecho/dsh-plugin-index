@@ -12,4 +12,13 @@ jobs:
         with:
           node-version: 24
       - run: npm install --no-save --ignore-scripts @deepseek-ai/dsh-plugin-market-index@0.3.0-rc.3
-      - run: node --input-type=module -e 'import fs from "node:fs"; import {parseMarketIndex} from "@deepseek-ai/dsh-plugin-market-index"; parseMarketIndex(JSON.parse(fs.readFileSync("index.json", "utf8")), "https://example.test/index.json"); console.log("Index valid")'
+      - name: Validate HTTPS and Git sources
+        run: |
+          node --input-type=module <<'JS'
+          import {parseMarketIndex} from '@deepseek-ai/dsh-plugin-market-index';
+          import {readFileSync} from 'node:fs';
+          for(const url of ['https://chosenecho.github.io/dsh-plugin-index/index.json','git+https://github.com/ChosenEcho/dsh-plugin-index.git']) {
+            const index = parseMarketIndex(JSON.parse(readFileSync('index.json','utf8')),url);
+            console.log(url,index.plugins.length);
+          }
+          JS
