@@ -30,7 +30,7 @@
         "en": "Together Writing"
       },
       "name": "dsh-writing",
-      "icon": "https://chosenecho.github.io/dsh-plugin-index/icons/dsh-writing.svg"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-writing/main/icons/icon.svg"
     },
     {
       "repository": {
@@ -61,7 +61,7 @@
         "en": "Together Reading"
       },
       "name": "dsh-reading",
-      "icon": "https://chosenecho.github.io/dsh-plugin-index/icons/dsh-reading.svg"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-reading/main/icons/icon.svg"
     },
     {
       "repository": {
@@ -92,7 +92,7 @@
         "en": "Together Drawing"
       },
       "name": "dsh-drawing",
-      "icon": "https://chosenecho.github.io/dsh-plugin-index/icons/dsh-drawing.svg"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-drawing/main/icons/icon.svg"
     },
     {
       "repository": {
@@ -123,7 +123,7 @@
         "en": "PDF Index"
       },
       "name": "dsh-pdf-index",
-      "icon": "https://chosenecho.github.io/dsh-plugin-index/icons/dsh-pdf-index.svg"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-pdf-index/main/icons/icon.svg"
     },
     {
       "repository": {
@@ -154,7 +154,7 @@
         "en": "Together Explore"
       },
       "name": "dsh-explore",
-      "icon": "https://chosenecho.github.io/dsh-plugin-index/icons/dsh-explore.svg"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-explore/main/icons/icon.svg"
     }
   ],
   "title": {
