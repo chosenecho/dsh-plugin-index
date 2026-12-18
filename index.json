@@ -251,6 +251,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.3.4",
+          "publishTimestamp": 1797602324,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/draw-together",
+            "commit": "ce6f83e4c6be9459ec04ea1002d0c1ce6f1f1bc7"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "version": "0.3.3",
           "publishTimestamp": 1797587420,
           "source": {
