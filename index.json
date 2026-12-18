@@ -361,6 +361,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.6.0",
+          "publishTimestamp": 1797562758,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/dsh-explore",
+            "commit": "034fcf88cf00e617a7e9b39a5c3559e3e73be92a"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "version": "0.5.3",
           "publishTimestamp": 1797514220,
           "source": {
