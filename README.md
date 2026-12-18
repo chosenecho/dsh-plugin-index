@@ -23,7 +23,7 @@
 | 一起阅读 | 阅读与讨论 | [read-together](https://github.com/ChosenEcho/read-together) |
 | 一起画画 | 绘画与图形编辑 | [draw-together](https://github.com/ChosenEcho/draw-together) |
 | 一起查找 | PDF 文档发现 | [search-together](https://github.com/ChosenEcho/search-together) |
-| 一起探索 | 个人记忆、活动引导与接续 | [explore-together](https://github.com/ChosenEcho/explore-together) |
+| 一起探索 | 提供「一起试试 · Try Together」预设、个人记忆与活动接续 | [explore-together](https://github.com/ChosenEcho/explore-together) |
 
 各插件保持独立仓库和发布周期。本仓库提供系列介绍、官方格式的 index.json 和索引发布配置。
 
