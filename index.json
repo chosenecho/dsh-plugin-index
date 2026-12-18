@@ -378,6 +378,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.9.1",
+          "publishTimestamp": 1797603674,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/explore-together",
+            "commit": "bd0f6f8479110bb7be7a02c42dd1f814e7669146"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "version": "0.9.0",
           "publishTimestamp": 1797602431,
           "source": {
@@ -479,8 +491,8 @@
         "en": "Personal memory, activity guidance, and cross-session continuity"
       },
       "title": {
-        "zh": "一起探索",
-        "en": "Explore Together"
+        "zh": "一起试试",
+        "en": "Try Together"
       },
       "name": "dsh-explore",
       "icon": "https://raw.githubusercontent.com/ChosenEcho/explore-together/main/icons/icon.png"
