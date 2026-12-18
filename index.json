@@ -9,6 +9,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.3.8",
+          "publishTimestamp": 1797561399,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "commit": "d82c3c947d75359e5e617a2da60a47a3982a26b7"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "version": "0.3.7",
           "publishTimestamp": 1797526588,
           "source": {
