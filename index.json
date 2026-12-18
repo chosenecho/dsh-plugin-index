@@ -3,9 +3,9 @@
   "plugins": [
     {
       "repository": {
-        "url": "https://github.com/ChosenEcho/dsh-writing"
+        "url": "https://github.com/ChosenEcho/write-together"
       },
-      "homepage": "https://github.com/ChosenEcho/dsh-writing#readme",
+      "homepage": "https://github.com/ChosenEcho/write-together#readme",
       "author": "ChosenEcho",
       "versions": [
         {
@@ -13,7 +13,7 @@
           "publishTimestamp": 1797561399,
           "source": {
             "type": "git",
-            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "url": "https://github.com/ChosenEcho/write-together",
             "commit": "d82c3c947d75359e5e617a2da60a47a3982a26b7"
           },
           "engines": {
@@ -25,7 +25,7 @@
           "publishTimestamp": 1797526588,
           "source": {
             "type": "git",
-            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "url": "https://github.com/ChosenEcho/write-together",
             "commit": "ead573410249433485c9ac15e313b21715ca9f4a"
           },
           "engines": {
@@ -37,7 +37,7 @@
           "publishTimestamp": 1797524273,
           "source": {
             "type": "git",
-            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "url": "https://github.com/ChosenEcho/write-together",
             "commit": "40ea28c432da73bc6fbec19c5235083c4b81cc18"
           },
           "engines": {
@@ -49,7 +49,7 @@
           "publishTimestamp": 1797515253,
           "source": {
             "type": "git",
-            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "url": "https://github.com/ChosenEcho/write-together",
             "commit": "aee9aef6c20a453dff279c1ec965e1e97fcb4e5b"
           },
           "engines": {
@@ -61,7 +61,7 @@
           "publishTimestamp": 1797514219,
           "source": {
             "type": "git",
-            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "url": "https://github.com/ChosenEcho/write-together",
             "commit": "3969f10af4c7b8b920826bce35ebee442136114e"
           },
           "engines": {
@@ -72,7 +72,7 @@
           "publishTimestamp": 1797511853,
           "source": {
             "commit": "9355bf6bbfabb6360239727ca1530c683244b9d4",
-            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "url": "https://github.com/ChosenEcho/write-together",
             "type": "git"
           },
           "version": "0.3.3",
@@ -84,7 +84,7 @@
           "publishTimestamp": 1797508858,
           "source": {
             "commit": "8686490c64a85601f1bed56712ab1423f8c7ee4d",
-            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "url": "https://github.com/ChosenEcho/write-together",
             "type": "git"
           },
           "version": "0.3.2",
@@ -96,7 +96,7 @@
           "publishTimestamp": 1797507251,
           "source": {
             "commit": "3c001575d15eedc3d8c08d480950d5ad7df251cd",
-            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "url": "https://github.com/ChosenEcho/write-together",
             "type": "git"
           },
           "version": "0.3.1",
@@ -108,7 +108,7 @@
           "publishTimestamp": 1797523200,
           "source": {
             "commit": "91748139a6c2f7b9871dbfc8893c008f559c194a",
-            "url": "https://github.com/ChosenEcho/dsh-writing",
+            "url": "https://github.com/ChosenEcho/write-together",
             "type": "git"
           },
           "version": "0.3.0",
@@ -123,23 +123,23 @@
       },
       "title": {
         "zh": "一起写作",
-        "en": "Together Writing"
+        "en": "Write Together"
       },
       "name": "dsh-writing",
-      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-writing/main/icons/icon.png"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/write-together/main/icons/icon.png"
     },
     {
       "repository": {
-        "url": "https://github.com/ChosenEcho/dsh-reading"
+        "url": "https://github.com/ChosenEcho/read-together"
       },
-      "homepage": "https://github.com/ChosenEcho/dsh-reading#readme",
+      "homepage": "https://github.com/ChosenEcho/read-together#readme",
       "author": "ChosenEcho",
       "versions": [
         {
           "publishTimestamp": 1797511853,
           "source": {
             "commit": "477d1232116f0352374a508747203d313668ddb0",
-            "url": "https://github.com/ChosenEcho/dsh-reading",
+            "url": "https://github.com/ChosenEcho/read-together",
             "type": "git"
           },
           "version": "0.1.3",
@@ -151,7 +151,7 @@
           "publishTimestamp": 1797508858,
           "source": {
             "commit": "10e8060686bb9fa6eea0904021612bf1d7f4dd38",
-            "url": "https://github.com/ChosenEcho/dsh-reading",
+            "url": "https://github.com/ChosenEcho/read-together",
             "type": "git"
           },
           "version": "0.1.2",
@@ -163,7 +163,7 @@
           "publishTimestamp": 1797507251,
           "source": {
             "commit": "09b6d3578f2da33590cb87596bc992fd11d2a05d",
-            "url": "https://github.com/ChosenEcho/dsh-reading",
+            "url": "https://github.com/ChosenEcho/read-together",
             "type": "git"
           },
           "version": "0.1.1",
@@ -175,7 +175,7 @@
           "publishTimestamp": 1797523200,
           "source": {
             "commit": "88de126aac7c506a40455ff4e45fa0f0143062d1",
-            "url": "https://github.com/ChosenEcho/dsh-reading",
+            "url": "https://github.com/ChosenEcho/read-together",
             "type": "git"
           },
           "version": "0.1.0",
@@ -190,16 +190,16 @@
       },
       "title": {
         "zh": "一起阅读",
-        "en": "Together Reading"
+        "en": "Read Together"
       },
       "name": "dsh-reading",
-      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-reading/main/icons/icon.png"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/read-together/main/icons/icon.png"
     },
     {
       "repository": {
-        "url": "https://github.com/ChosenEcho/dsh-drawing"
+        "url": "https://github.com/ChosenEcho/draw-together"
       },
-      "homepage": "https://github.com/ChosenEcho/dsh-drawing#readme",
+      "homepage": "https://github.com/ChosenEcho/draw-together#readme",
       "author": "ChosenEcho",
       "versions": [
         {
@@ -207,7 +207,7 @@
           "publishTimestamp": 1797514219,
           "source": {
             "type": "git",
-            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "url": "https://github.com/ChosenEcho/draw-together",
             "commit": "781956620bc68e4b664ceb86d2596ab2cb38fcac"
           },
           "engines": {
@@ -218,7 +218,7 @@
           "publishTimestamp": 1797512032,
           "source": {
             "commit": "ac1720ca40f7dec03bd2b8fbc96a3d8eb7b47c98",
-            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "url": "https://github.com/ChosenEcho/draw-together",
             "type": "git"
           },
           "version": "0.2.0",
@@ -230,7 +230,7 @@
           "publishTimestamp": 1797511853,
           "source": {
             "commit": "2fec650f151329fefab200e1c141afc837f43085",
-            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "url": "https://github.com/ChosenEcho/draw-together",
             "type": "git"
           },
           "version": "0.1.3",
@@ -242,7 +242,7 @@
           "publishTimestamp": 1797508858,
           "source": {
             "commit": "c1a303384b48ff750228b9bc8c21691831f2a698",
-            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "url": "https://github.com/ChosenEcho/draw-together",
             "type": "git"
           },
           "version": "0.1.2",
@@ -254,7 +254,7 @@
           "publishTimestamp": 1797507251,
           "source": {
             "commit": "2f933dbe06a47c7631f95b31c6e2d5acf43f3564",
-            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "url": "https://github.com/ChosenEcho/draw-together",
             "type": "git"
           },
           "version": "0.1.1",
@@ -266,7 +266,7 @@
           "publishTimestamp": 1797523200,
           "source": {
             "commit": "0d3597b9f8bc7ef5fd486b1b674230b62e7b13b6",
-            "url": "https://github.com/ChosenEcho/dsh-drawing",
+            "url": "https://github.com/ChosenEcho/draw-together",
             "type": "git"
           },
           "version": "0.1.0",
@@ -281,10 +281,10 @@
       },
       "title": {
         "zh": "一起画画",
-        "en": "Together Drawing"
+        "en": "Draw Together"
       },
       "name": "dsh-drawing",
-      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-drawing/main/icons/icon.png"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/draw-together/main/icons/icon.png"
     },
     {
       "repository": {
@@ -355,9 +355,9 @@
     },
     {
       "repository": {
-        "url": "https://github.com/ChosenEcho/dsh-explore"
+        "url": "https://github.com/ChosenEcho/explore-together"
       },
-      "homepage": "https://github.com/ChosenEcho/dsh-explore#readme",
+      "homepage": "https://github.com/ChosenEcho/explore-together#readme",
       "author": "ChosenEcho",
       "versions": [
         {
@@ -365,7 +365,7 @@
           "publishTimestamp": 1797562758,
           "source": {
             "type": "git",
-            "url": "https://github.com/ChosenEcho/dsh-explore",
+            "url": "https://github.com/ChosenEcho/explore-together",
             "commit": "034fcf88cf00e617a7e9b39a5c3559e3e73be92a"
           },
           "engines": {
@@ -377,7 +377,7 @@
           "publishTimestamp": 1797514220,
           "source": {
             "type": "git",
-            "url": "https://github.com/ChosenEcho/dsh-explore",
+            "url": "https://github.com/ChosenEcho/explore-together",
             "commit": "a56fdc0ec08c5cd561c6d7cd3c4e3e4ec29c56fc"
           },
           "engines": {
@@ -388,7 +388,7 @@
           "publishTimestamp": 1797508155,
           "source": {
             "commit": "ae590657b1da13b22d533e1a9bb2443abd5cab45",
-            "url": "https://github.com/ChosenEcho/dsh-explore",
+            "url": "https://github.com/ChosenEcho/explore-together",
             "type": "git"
           },
           "version": "0.5.2",
@@ -400,7 +400,7 @@
           "publishTimestamp": 1797507251,
           "source": {
             "commit": "a3ca75decc3d89836a29e32c35aa5b3fd3981601",
-            "url": "https://github.com/ChosenEcho/dsh-explore",
+            "url": "https://github.com/ChosenEcho/explore-together",
             "type": "git"
           },
           "version": "0.5.1",
@@ -412,7 +412,7 @@
           "publishTimestamp": 1797523200,
           "source": {
             "commit": "8e230bcb7f84bd279773016c5af1cc47eb7d006a",
-            "url": "https://github.com/ChosenEcho/dsh-explore",
+            "url": "https://github.com/ChosenEcho/explore-together",
             "type": "git"
           },
           "version": "0.5.0",
@@ -427,14 +427,14 @@
       },
       "title": {
         "zh": "一起探索",
-        "en": "Together Explore"
+        "en": "Explore Together"
       },
       "name": "dsh-explore",
-      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-explore/main/icons/icon.png"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/explore-together/main/icons/icon.png"
     }
   ],
   "title": {
     "zh": "一起试试",
-    "en": "Together With Me"
+    "en": "Try Together"
   }
 }

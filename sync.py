@@ -19,10 +19,16 @@ def stable(version):
 
 def update(plugin, get=api):
     name = plugin['name']
-    url = 'https://github.com/ChosenEcho/' + name
+    repository = {
+        'dsh-writing': 'write-together',
+        'dsh-reading': 'read-together',
+        'dsh-drawing': 'draw-together',
+        'dsh-explore': 'explore-together',
+    }.get(name, name)
+    url = 'https://github.com/ChosenEcho/' + repository
     if not re.fullmatch('dsh-[a-z0-9-]+', name) or plugin['repository']['url'] != url:
         raise ValueError('Unexpected plugin repository')
-    repo = 'repos/ChosenEcho/' + name
+    repo = 'repos/ChosenEcho/' + repository
     sha = get(repo + '/git/ref/heads/main')['object']['sha']
     if not re.fullmatch('[0-9a-f]{40}', sha):
         raise ValueError('Invalid commit for ' + name)

@@ -1,4 +1,4 @@
-# 一起试试 · Together With Me
+# 一起试试 · Try Together
 
 「一起试试」是一组面向 DeepSeek Harness 的独立插件，覆盖写作、阅读、绘画、探索与 PDF 文档发现。每个插件可单独安装、升级和卸载。
 
@@ -19,11 +19,11 @@
 
 | 插件 | 方向 | 仓库 |
 | --- | --- | --- |
-| 一起写作 | 写作与编辑 | [dsh-writing](https://github.com/ChosenEcho/dsh-writing) |
-| 一起阅读 | 阅读与讨论 | [dsh-reading](https://github.com/ChosenEcho/dsh-reading) |
-| 一起画画 | 绘画与图形编辑 | [dsh-drawing](https://github.com/ChosenEcho/dsh-drawing) |
+| 一起写作 | 写作与编辑 | [write-together](https://github.com/ChosenEcho/write-together) |
+| 一起阅读 | 阅读与讨论 | [read-together](https://github.com/ChosenEcho/read-together) |
+| 一起画画 | 绘画与图形编辑 | [draw-together](https://github.com/ChosenEcho/draw-together) |
 | PDF 入口索引 | PDF 文档发现 | [dsh-pdf-index](https://github.com/ChosenEcho/dsh-pdf-index) |
-| 一起探索 | 个人记忆、活动引导与接续 | [dsh-explore](https://github.com/ChosenEcho/dsh-explore) |
+| 一起探索 | 个人记忆、活动引导与接续 | [explore-together](https://github.com/ChosenEcho/explore-together) |
 
 各插件保持独立仓库和发布周期。本仓库提供系列介绍、官方格式的 index.json 和索引发布配置。
 

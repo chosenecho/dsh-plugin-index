@@ -35,3 +35,15 @@ class SyncTest(unittest.TestCase):
     def test_identity(self):
         self.pkg['name'] = 'other'
         self.assertRaises(ValueError, update, self.plugin, self.get)
+
+    def test_repository_mapping(self):
+        for plugin in json.loads(Path('index.json').read_bytes())['plugins']:
+            repo = plugin['repository']['url'].split('/')[-1]
+            calls = []
+            def fetch(path):
+                calls.append(path)
+                return dict(object=dict(sha=plugin['versions'][0]['source']['commit']))
+            self.assertFalse(update(plugin, fetch))
+            self.assertEqual(calls, ['repos/ChosenEcho/' + repo + '/git/ref/heads/main'])
+            plugin['repository']['url'] += '-other'
+            self.assertRaises(ValueError, update, plugin, fetch)
