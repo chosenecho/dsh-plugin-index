@@ -433,6 +433,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.8.0",
+          "publishTimestamp": 1797596006,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/explore-together",
+            "commit": "93af72dcd952bfe30794000a68503eedc28df4c6"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "version": "0.7.0",
           "publishTimestamp": 1797587423,
           "source": {
