@@ -13,7 +13,7 @@
 
 ## 插件矩阵
 
-![一起写作、一起阅读、一起画画、PDF 入口索引和一起探索的图标原稿](icons/source.png)
+![一起写作、一起阅读、一起画画、一起查找和一起探索的图标原稿](icons/source.png)
 
 五个插件共用原稿下排的配色。索引读取各仓库的透明 PNG，深浅主题使用同一份文件。
 
@@ -22,7 +22,7 @@
 | 一起写作 | 写作与编辑 | [write-together](https://github.com/ChosenEcho/write-together) |
 | 一起阅读 | 阅读与讨论 | [read-together](https://github.com/ChosenEcho/read-together) |
 | 一起画画 | 绘画与图形编辑 | [draw-together](https://github.com/ChosenEcho/draw-together) |
-| PDF 入口索引 | PDF 文档发现 | [dsh-pdf-index](https://github.com/ChosenEcho/dsh-pdf-index) |
+| 一起查找 | PDF 文档发现 | [search-together](https://github.com/ChosenEcho/search-together) |
 | 一起探索 | 个人记忆、活动引导与接续 | [explore-together](https://github.com/ChosenEcho/explore-together) |
 
 各插件保持独立仓库和发布周期。本仓库提供系列介绍、官方格式的 index.json 和索引发布配置。

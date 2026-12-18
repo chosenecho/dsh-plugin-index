@@ -288,16 +288,16 @@
     },
     {
       "repository": {
-        "url": "https://github.com/ChosenEcho/dsh-pdf-index"
+        "url": "https://github.com/ChosenEcho/search-together"
       },
-      "homepage": "https://github.com/ChosenEcho/dsh-pdf-index#readme",
+      "homepage": "https://github.com/ChosenEcho/search-together#readme",
       "author": "ChosenEcho",
       "versions": [
         {
           "publishTimestamp": 1797523200,
           "source": {
             "commit": "7f0a4db51ef07b266127826ebe33ecd2a75ec955",
-            "url": "https://github.com/ChosenEcho/dsh-pdf-index",
+            "url": "https://github.com/ChosenEcho/search-together",
             "type": "git"
           },
           "version": "0.1.3",
@@ -309,7 +309,7 @@
           "publishTimestamp": 1797508858,
           "source": {
             "commit": "ad5b52dc522e204e02f6902c8adc031d4311befe",
-            "url": "https://github.com/ChosenEcho/dsh-pdf-index",
+            "url": "https://github.com/ChosenEcho/search-together",
             "type": "git"
           },
           "version": "0.1.2",
@@ -321,7 +321,7 @@
           "publishTimestamp": 1797507251,
           "source": {
             "commit": "4242e79c1f321451090436006ed524c925d1a735",
-            "url": "https://github.com/ChosenEcho/dsh-pdf-index",
+            "url": "https://github.com/ChosenEcho/search-together",
             "type": "git"
           },
           "version": "0.1.1",
@@ -333,7 +333,7 @@
           "publishTimestamp": 1797523200,
           "source": {
             "commit": "e082e976a7d9c1e482dc773d163ae9eec14c5ab4",
-            "url": "https://github.com/ChosenEcho/dsh-pdf-index",
+            "url": "https://github.com/ChosenEcho/search-together",
             "type": "git"
           },
           "version": "0.1.0",
@@ -343,15 +343,15 @@
         }
       ],
       "description": {
-        "zh": "发现和打开 PDF 文档",
-        "en": "Find and open PDF documents"
+        "zh": "检索工作区 PDF，定位相关页面",
+        "en": "Search workspace PDFs and locate matching pages"
       },
       "title": {
-        "zh": "PDF 入口索引",
-        "en": "PDF Index"
+        "zh": "一起查找",
+        "en": "Search Together"
       },
       "name": "dsh-pdf-index",
-      "icon": "https://raw.githubusercontent.com/ChosenEcho/dsh-pdf-index/main/icons/icon.png"
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/search-together/main/icons/icon.png"
     },
     {
       "repository": {

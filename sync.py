@@ -24,6 +24,7 @@ def update(plugin, get=api):
         'dsh-reading': 'read-together',
         'dsh-drawing': 'draw-together',
         'dsh-explore': 'explore-together',
+        'dsh-pdf-index': 'search-together',
     }.get(name, name)
     url = 'https://github.com/ChosenEcho/' + repository
     if not re.fullmatch('dsh-[a-z0-9-]+', name) or plugin['repository']['url'] != url:
