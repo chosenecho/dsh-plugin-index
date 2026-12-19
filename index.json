@@ -551,10 +551,10 @@
         "en": "Personal memory, activity guidance, and cross-session continuity"
       },
       "title": {
-        "zh": "一起试试",
-        "en": "Try Together"
+        "zh": "一起探索",
+        "en": "Explore Together"
       },
-      "name": "dsh-explore",
+      "name": "dsh-explore-together",
       "icon": "https://raw.githubusercontent.com/ChosenEcho/explore-together/main/icons/icon.png"
     }
   ],
