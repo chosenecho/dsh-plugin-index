@@ -9,6 +9,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.3.12",
+          "publishTimestamp": 1797914604,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/write-together",
+            "commit": "3ef5ff4b92cb79f8b7f9f476054bd80b1e58e59d"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "version": "0.3.11",
           "publishTimestamp": 1797618375,
           "source": {
@@ -172,6 +184,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.3.1",
+          "publishTimestamp": 1797914606,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/read-together",
+            "commit": "072465e044bd798700f91a642fe53387203e3d57"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "version": "0.3.0",
           "publishTimestamp": 1797623104,
           "source": {
@@ -286,6 +310,18 @@
       "homepage": "https://github.com/ChosenEcho/draw-together#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "version": "0.3.6",
+          "publishTimestamp": 1797914607,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/draw-together",
+            "commit": "6b36d6962f8acb505329b39e6822cf0ae608aa0e"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
         {
           "version": "0.3.5",
           "publishTimestamp": 1797618378,
@@ -417,6 +453,37 @@
       },
       "name": "dsh-drawing",
       "icon": "https://raw.githubusercontent.com/ChosenEcho/draw-together/main/icons/icon.png"
+    },
+    {
+      "repository": {
+        "url": "https://github.com/ChosenEcho/memory-together"
+      },
+      "homepage": "https://github.com/ChosenEcho/memory-together#readme",
+      "author": "ChosenEcho",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797914609,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/memory-together",
+            "commit": "26f3d23654a5c50ea20bcf71f63b73bad607d54b"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        }
+      ],
+      "description": {
+        "zh": "在日常对话中维护本地长期记忆，支持查看和恢复",
+        "en": "Maintain local long-term memory across conversations, with browsing and recovery"
+      },
+      "title": {
+        "zh": "长期记忆",
+        "en": "Memory Together"
+      },
+      "name": "dsh-memory-together",
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/memory-together/main/icons/icon.png"
     },
     {
       "name": "dsh-local-dictation",
