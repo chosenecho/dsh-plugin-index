@@ -9,6 +9,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.4.0",
+          "publishTimestamp": 1797961699,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/write-together",
+            "commit": "201fad6f345a4db1b8df310560995455e88bc724"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        },
+        {
           "version": "0.3.12",
           "publishTimestamp": 1797914604,
           "source": {
@@ -310,6 +322,18 @@
       "homepage": "https://github.com/ChosenEcho/draw-together#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1797961701,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/draw-together",
+            "commit": "6a5225e2c6d787a376b38e7a05ca4ece2a763b83"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        },
         {
           "version": "0.3.6",
           "publishTimestamp": 1797914607,
