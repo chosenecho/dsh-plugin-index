@@ -196,6 +196,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.3.3",
+          "publishTimestamp": 1798069446,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/read-together",
+            "commit": "83da9c5ab94ef27cd8355975b21627cd9e995768"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "version": "0.3.2",
           "publishTimestamp": 1798028242,
           "source": {
@@ -509,6 +521,18 @@
       "homepage": "https://github.com/ChosenEcho/memory-together#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1798069447,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/memory-together",
+            "commit": "fa59284ee7245e122b9a046ab67650c95920b99d"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        },
         {
           "version": "0.2.1",
           "publishTimestamp": 1798028246,
