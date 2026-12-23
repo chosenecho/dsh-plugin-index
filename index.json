@@ -196,6 +196,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.3.2",
+          "publishTimestamp": 1798028242,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/read-together",
+            "commit": "149f5e9de7d868a8515ee5b62950f3bb395aebf3"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        },
+        {
           "version": "0.3.1",
           "publishTimestamp": 1797914606,
           "source": {
@@ -322,6 +334,18 @@
       "homepage": "https://github.com/ChosenEcho/draw-together#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1798028244,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/draw-together",
+            "commit": "c5a4931126a90691ce1e8c1eeb1cce3fc6f6befb"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        },
         {
           "version": "0.4.0",
           "publishTimestamp": 1797961701,
@@ -485,6 +509,18 @@
       "homepage": "https://github.com/ChosenEcho/memory-together#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1798028246,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/memory-together",
+            "commit": "8dd41374f80ce8ff2d9d0dd6f74ed128d57f1059"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1798019686,
