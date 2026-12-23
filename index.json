@@ -486,6 +486,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.2.0",
+          "publishTimestamp": 1798019686,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/memory-together",
+            "commit": "3424eb39a300b51c8221ca28b4f25bb8cc504509"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        },
+        {
           "version": "0.1.1",
           "publishTimestamp": 1797915710,
           "source": {
