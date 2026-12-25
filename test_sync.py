@@ -2,7 +2,7 @@ import base64
 import json
 import unittest
 from pathlib import Path
-from sync import update
+from sync import RENAMES, update
 
 
 class SyncTest(unittest.TestCase):
@@ -35,6 +35,33 @@ class SyncTest(unittest.TestCase):
     def test_identity(self):
         self.pkg['name'] = 'other'
         self.assertRaises(ValueError, update, self.plugin, self.get)
+
+    def test_rename_keeps_installable_history(self):
+        for old, new in RENAMES.items():
+            plugins = json.loads(Path('index.json').read_bytes())['plugins']
+            plugin = next(p for p in plugins if p['name'] == old)
+            history = json.loads(json.dumps(plugin['versions']))
+            title = plugin['title'].copy()
+            entries = [plugin]
+            self.pkg.update(name=new, version=history[0]['version'])
+            self.assertFalse(update(plugin, self.get, plugins=entries))
+            self.assertEqual(len(entries), 1)
+            self.pkg.update(version='99.0.0')
+            self.assertTrue(update(plugin, self.get, plugins=entries))
+            self.assertEqual(plugin['versions'], history)
+            self.assertEqual(plugin['name'], old)
+            self.assertIn(new, plugin['description']['zh'])
+            current = entries[1]
+            self.assertEqual(current['title'], title)
+            self.assertEqual(current['name'], new)
+            self.assertEqual([v['version'] for v in current['versions']], ['99.0.0'])
+            self.assertFalse(update(plugin, self.fail, plugins=entries))
+            self.assertFalse(update(current, self.get, plugins=entries))
+            self.assertEqual(len(entries), 2)
+
+    def test_reject_wrong_successor(self):
+        self.pkg['name'] = 'dsh-other-together'
+        self.assertRaises(ValueError, update, self.plugin, self.get, plugins=[self.plugin])
 
     def test_repository_mapping(self):
         for plugin in json.loads(Path('index.json').read_bytes())['plugins']:

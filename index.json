@@ -196,6 +196,37 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.4.0",
+          "publishTimestamp": 1798199348,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/read-together",
+            "commit": "fddb96920c319b8262401bf46827e032ce0b37d9"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3"
+          }
+        }
+      ],
+      "description": {
+        "zh": "与 AI 一起读 PDF。选中原文就能引用、提问或翻译，读到重要的地方可以加书签。",
+        "en": "Read PDFs with AI. Select a passage to quote it, ask a question, or translate it. Bookmark pages to revisit later."
+      },
+      "title": {
+        "zh": "一起阅读",
+        "en": "Read Together"
+      },
+      "name": "dsh-reading-together",
+      "icon": "https://raw.githubusercontent.com/ChosenEcho/read-together/main/icons/icon.png"
+    },
+    {
+      "repository": {
+        "url": "https://github.com/ChosenEcho/read-together"
+      },
+      "homepage": "https://github.com/ChosenEcho/read-together#readme",
+      "author": "ChosenEcho",
+      "versions": [
+        {
           "version": "0.3.3",
           "publishTimestamp": 1798069446,
           "source": {
@@ -329,12 +360,12 @@
         }
       ],
       "description": {
-        "zh": "阅读、定位内容并讨论文本",
-        "en": "Read, locate passages, and discuss texts"
+        "zh": "请备份配置并移除旧版，再安装 dsh-reading-together。新版本沿用原书签。",
+        "en": "Back up your profile and remove this version before installing dsh-reading-together. Your bookmarks carry over."
       },
       "title": {
-        "zh": "一起阅读",
-        "en": "Read Together"
+        "zh": "一起阅读（旧版）",
+        "en": "Read Together (Legacy)"
       },
       "name": "dsh-reading",
       "icon": "https://raw.githubusercontent.com/ChosenEcho/read-together/main/icons/icon.png"

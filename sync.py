@@ -17,17 +17,25 @@ def stable(version):
     return ()
 
 
-def update(plugin, get=api):
+RENAMES = {'dsh-reading': 'dsh-reading-together'}
+REPOSITORIES = {
+    'dsh-writing': 'write-together',
+    'dsh-reading': 'read-together',
+    'dsh-drawing': 'draw-together',
+    'dsh-memory-together': 'memory-together',
+}
+REPOSITORIES.update({new: REPOSITORIES[old] for old, new in RENAMES.items()})
+
+
+def update(plugin, get=api, *, plugins=None):
     name = plugin['name']
-    repository = {
-        'dsh-writing': 'write-together',
-        'dsh-reading': 'read-together',
-        'dsh-drawing': 'draw-together',
-        'dsh-memory-together': 'memory-together',
-    }.get(name, name)
+    repository = REPOSITORIES.get(name, name)
     url = 'https://github.com/ChosenEcho/' + repository
     if not re.fullmatch('dsh-[a-z0-9-]+', name) or plugin['repository']['url'] != url:
         raise ValueError('Unexpected plugin repository')
+    successor = RENAMES.get(name)
+    if successor and plugins is not None and any(p['name'] == successor for p in plugins):
+        return False
     repo = 'repos/ChosenEcho/' + repository
     sha = get(repo + '/git/ref/heads/main')['object']['sha']
     if not re.fullmatch('[0-9a-f]{40}', sha):
@@ -37,7 +45,8 @@ def update(plugin, get=api):
         return False
     blob = get(repo + '/contents/package.json?ref=' + sha)
     pkg = json.loads(base64.b64decode(blob['content']))
-    if pkg['name'] != name or pkg.get('private'):
+    renamed = successor is not None and pkg['name'] == successor and plugins is not None
+    if (pkg['name'] != name and not renamed) or pkg.get('private'):
         raise ValueError('Unexpected package for ' + name)
     version = pkg['version']
     if not stable(version) or stable(version) <= max(stable(v['version']) for v in versions):
@@ -45,6 +54,16 @@ def update(plugin, get=api):
     engine = pkg['engines']['dsh']
     if not isinstance(engine, str) or not engine.strip():
         raise ValueError('Missing Harness compatibility for ' + name)
+    if renamed:
+        # A package name is an installation identity. Never mix commits across identities.
+        versions = []
+        plugins.append(dict(plugin, name=successor, versions=versions))
+        plugin['title'] = {**plugin['title'], 'zh': plugin['title']['zh'] + '（旧版）',
+                           'en': plugin['title']['en'] + ' (Legacy)'}
+        plugin['description'] = {
+            'zh': f'请先保存作品并备份配置，移除旧包后再安装 {successor}。',
+            'en': f'Save your work and back up your profile. Remove this package before installing {successor}.',
+        }
     versions.insert(0, dict(version=version, publishTimestamp=int(time.time()),
                             source=dict(type='git', url=url, commit=sha), engines=dict(dsh=engine)))
     return True
@@ -54,8 +73,11 @@ if __name__ == '__main__':
     path = Path('index.json')
     index = json.loads(path.read_bytes())
     changed = False
-    for plugin in index['plugins']:
-        added = update(plugin)
+    for plugin in list(index['plugins']):
+        count = len(index['plugins'])
+        added = update(plugin, plugins=index['plugins'])
+        if len(index['plugins']) > count:
+            plugin = index['plugins'][-1]
         changed |= added
         print(plugin['name'], plugin['versions'][0]['version'], 'added' if added else 'unchanged')
     if changed:

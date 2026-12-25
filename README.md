@@ -20,12 +20,16 @@
 | 插件 | 方向 | 仓库 |
 | --- | --- | --- |
 | 一起写作 | 写作与编辑 | [write-together](https://github.com/ChosenEcho/write-together) |
-| 一起阅读 | 阅读、查找与批注 | [read-together](https://github.com/ChosenEcho/read-together) |
+| 一起阅读 · Read Together | 与 AI 一起读 PDF。选中原文就能引用、提问或翻译，读到重要的地方可以加书签。 | [read-together](https://github.com/ChosenEcho/read-together) |
 | 一起画画 | 绘画与图形编辑 | [draw-together](https://github.com/ChosenEcho/draw-together) |
 | 长期记忆 | 在对话中维护本地记忆，支持查看和恢复 | [memory-together](https://github.com/ChosenEcho/memory-together) |
 | 本地听写 | Windows x64 本机中英文实时听写，停止后由当前模型统一整理 | [dsh-local-dictation](https://github.com/ChosenEcho/dsh-local-dictation) |
 
 各插件保持独立仓库和发布周期。本仓库提供系列介绍、官方格式的 index.json 和索引发布配置。
+
+## 一起阅读升级
+
+从 0.4.0 起，一起阅读使用新包名 `dsh-reading-together`。旧包 `dsh-reading` 不会自动切换。请备份配置，停用并移除旧包，再安装新版并重启 Harness。保留工作区里的 PDF 和 `.dsh-reading-bookmarks.json` 即可沿用书签。
 
 ## 自动同步
 
