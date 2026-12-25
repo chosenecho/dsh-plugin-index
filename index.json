@@ -347,6 +347,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.4.3",
+          "publishTimestamp": 1798199139,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/draw-together",
+            "commit": "0eea253d463d120c9cc9316ae05dc530aff9a2b9"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        },
+        {
           "version": "0.4.2",
           "publishTimestamp": 1798185393,
           "source": {
@@ -516,8 +528,8 @@
         }
       ],
       "description": {
-        "zh": "用自然语言共同创作和编辑图形",
-        "en": "Create and edit drawings with natural language"
+        "zh": "画几笔标出位置，让 AI 接着画。在同一张画布上继续修改、撤销或重做。",
+        "en": "Sketch where you want something and let AI draw it. Keep editing on the same canvas, with undo and redo."
       },
       "title": {
         "zh": "一起画画",
