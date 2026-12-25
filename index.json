@@ -534,6 +534,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.3.0",
+          "publishTimestamp": 1798190690,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/memory-together",
+            "commit": "047840f6cc27f49f4033b4d1a2bb641dbe0140ad"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4"
+          }
+        },
+        {
           "version": "0.2.2",
           "publishTimestamp": 1798069447,
           "source": {
@@ -595,11 +607,11 @@
         }
       ],
       "description": {
-        "zh": "在日常对话中维护本地长期记忆，支持查看和恢复",
-        "en": "Maintain local long-term memory across conversations, with browsing and recovery"
+        "zh": "让 AI 在日常对话中整理长期记忆，随时查看、管理或恢复。",
+        "en": "Let AI organize long-term memories as you chat. Review, manage, or restore them at any time."
       },
       "title": {
-        "zh": "长期记忆",
+        "zh": "一起记忆",
         "en": "Memory Together"
       },
       "name": "dsh-memory-together",
