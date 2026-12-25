@@ -19,13 +19,17 @@
 
 | 插件 | 方向 | 仓库 |
 | --- | --- | --- |
-| 一起写作 | 写作与编辑 | [write-together](https://github.com/ChosenEcho/write-together) |
+| 一起写作 · Write Together | 请 AI 起草文章，或选中一段让它润色。你可以直接编辑正文，也能单独撤销 AI 的修改。 | [write-together](https://github.com/ChosenEcho/write-together) |
 | 一起阅读 · Read Together | 与 AI 一起读 PDF。选中原文就能引用、提问或翻译，读到重要的地方可以加书签。 | [read-together](https://github.com/ChosenEcho/read-together) |
 | 一起画画 | 绘画与图形编辑 | [draw-together](https://github.com/ChosenEcho/draw-together) |
 | 长期记忆 | 在对话中维护本地记忆，支持查看和恢复 | [memory-together](https://github.com/ChosenEcho/memory-together) |
 | 本地听写 | Windows x64 本机中英文实时听写，停止后由当前模型统一整理 | [dsh-local-dictation](https://github.com/ChosenEcho/dsh-local-dictation) |
 
 各插件保持独立仓库和发布周期。本仓库提供系列介绍、官方格式的 index.json 和索引发布配置。
+
+## 一起写作升级
+
+从 0.5.0 起，一起写作使用新包名 `dsh-writing-together`。请先把未完成的文稿保存为 Markdown 或 TXT 文件，备份工作区和配置。停用并移除 `dsh-writing`，安装不带「旧版」标记的「一起写作」，再完整重启 Harness。旧包不会自动切换，请勿同时启用两个包。
 
 ## 一起阅读升级
 

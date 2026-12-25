@@ -17,7 +17,7 @@ def stable(version):
     return ()
 
 
-RENAMES = {'dsh-reading': 'dsh-reading-together'}
+RENAMES = {f'dsh-{kind}': f'dsh-{kind}-together' for kind in ('writing', 'reading')}
 REPOSITORIES = {
     'dsh-writing': 'write-together',
     'dsh-reading': 'read-together',
