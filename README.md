@@ -17,16 +17,16 @@
 
 ![系列早期图标原稿](icons/source.png)
 
-写作、阅读与绘画使用原稿下排的配色。本地听写使用内嵌的波形图标。
+写作、阅读与绘画使用原稿下排的配色。一起听写使用内嵌的波形图标。
 
 | 插件 | 方向 | 仓库 |
 | --- | --- | --- |
-| 澄清需求 · Clarify request | 发送前，用几道选择题补全草稿里的关键细节。确认后写回输入框，由你发送。 | [dsh-clarify](https://github.com/chosenecho/dsh-clarify) |
+| 一起说清 · Clarify Together | 发送前逐题补全请求，更新后可恢复原稿。 | [dsh-clarify](https://github.com/ChosenEcho/dsh-clarify) |
 | 一起写作 · Write Together | 请 AI 起草文章，或选中一段让它润色。你可以直接编辑正文，也能单独撤销 AI 的修改。 | [write-together](https://github.com/ChosenEcho/write-together) |
 | 一起阅读 · Read Together | 与 AI 一起读 PDF。选中原文就能引用、提问或翻译，读到重要的地方可以加书签。 | [read-together](https://github.com/ChosenEcho/read-together) |
 | 一起画画 | 绘画与图形编辑 | [draw-together](https://github.com/ChosenEcho/draw-together) |
 | 长期记忆 | 在对话中维护本地记忆，支持查看和恢复 | [memory-together](https://github.com/ChosenEcho/memory-together) |
-| 本地听写 | Windows x64 本机中英文实时听写，停止后由当前模型统一整理 | [dsh-local-dictation](https://github.com/ChosenEcho/dsh-local-dictation) |
+| 一起听写 · Dictate Together | Windows x64 本机实时听写，停止后由当前模型整理，可恢复原文。 | [dsh-local-dictation](https://github.com/ChosenEcho/dsh-local-dictation) |
 
 各插件保持独立仓库和发布周期。本仓库提供系列介绍、官方格式的 index.json 和索引发布配置。
 
@@ -37,6 +37,10 @@
 ## 一起阅读升级
 
 从 0.4.0 起，一起阅读使用新包名 `dsh-reading-together`。旧包 `dsh-reading` 不会自动切换。请备份配置，停用并移除旧包，再安装新版并重启 Harness。保留工作区里的 PDF 和 `.dsh-reading-bookmarks.json` 即可沿用书签。
+
+## 输入插件升级
+
+一起说清 2.0.0 使用 `dsh-clarify-together`，旧包为 `dsh-clarify`。一起听写 0.3.0 使用 `dsh-voice-input-together`，旧包为 `dsh-local-dictation`。请先备份配置和听写模型，再停用并移除对应旧包，重启 DSH 后安装新包。请勿并装。
 
 ## 自动同步
 

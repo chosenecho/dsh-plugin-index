@@ -18,7 +18,10 @@ def stable(version):
 
 
 RENAMES = {f'dsh-{kind}': f'dsh-{kind}-together' for kind in ('writing', 'reading')}
+RENAMES.update({'dsh-clarify': 'dsh-clarify-together', 'dsh-local-dictation': 'dsh-voice-input-together'})
 REPOSITORIES = {
+    'dsh-clarify': 'dsh-clarify',
+    'dsh-local-dictation': 'dsh-local-dictation',
     'dsh-writing': 'write-together',
     'dsh-reading': 'read-together',
     'dsh-drawing': 'draw-together',

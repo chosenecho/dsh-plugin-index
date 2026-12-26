@@ -752,14 +752,57 @@
       "icon": "https://raw.githubusercontent.com/ChosenEcho/memory-together/main/icons/icon.png"
     },
     {
-      "name": "dsh-local-dictation",
+      "name": "dsh-voice-input-together",
       "title": {
-        "en": "Local Dictation",
-        "zh": "本地听写"
+        "de": "Gemeinsam diktieren",
+        "en": "Dictate Together",
+        "es": "Dictar juntos",
+        "fr": "Dicter ensemble",
+        "ja": "一緒に音声入力",
+        "pt": "Ditar juntos",
+        "ru": "Диктуем вместе",
+        "zh": "一起听写"
       },
       "description": {
+        "de": "Diktiere auf Chinesisch oder Englisch. Nach dem Stoppen überarbeitet das Chatmodell den Text.",
         "en": "Dictate in Chinese or English. Your chat model cleans up the text when you stop.",
+        "es": "Dicta en chino o inglés. Al parar, el modelo del chat revisa el texto.",
+        "fr": "Dictez en chinois ou en anglais. À l’arrêt, le modèle de la conversation révise le texte.",
+        "ja": "中国語と英語をリアルタイムで文字起こしし、停止後に会話モデルが文章を整えます。",
+        "pt": "Dite em chinês ou inglês. Ao parar, o modelo da conversa revisa o texto.",
+        "ru": "Диктуйте на китайском или английском. После остановки модель чата отредактирует текст.",
         "zh": "中英文实时转写，结束听写后自动整理。"
+      },
+      "author": "ChosenEcho",
+      "homepage": "https://github.com/ChosenEcho/dsh-local-dictation#readme",
+      "repository": {
+        "url": "https://github.com/ChosenEcho/dsh-local-dictation"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDk2IDk2IiBmaWxsPSJub25lIj4KICA8dGl0bGU+5LiA6LW35ZCs5YaZIMK3IERpY3RhdGUgVG9nZXRoZXI8L3RpdGxlPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJ2b2ljZSIgeDE9IjI2IiB5MT0iMjIiIHgyPSI2NiIgeTI9IjgwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM1MDUzRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDY1Q0ZGIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJsZXZlbCIgeDE9IjQ2IiB5MT0iMjIiIHgyPSI0NiIgeTI9IjUwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMEUzQTkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBDQUJFIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8ZyBzdHJva2U9InVybCgjdm9pY2UpIiBzdHJva2Utd2lkdGg9IjQuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0xNiA0NGEzMCAzMCAwIDAgMCA2MCAwTTQ2IDc0djEzTTMyIDg3aDI4Ii8+CiAgICA8cmVjdCB4PSIyNyIgeT0iOSIgd2lkdGg9IjM4IiBoZWlnaHQ9IjU0IiByeD0iMTkiLz4KICAgIDxwYXRoIHN0cm9rZT0idXJsKCNsZXZlbCkiIGQ9Ik0zNyAzM3Y4bTktMTd2MjRtOS0xOXYxNCIvPgogICAgPHBhdGggc3Ryb2tlPSIjRkY3ODYzIiBkPSJtNzIgMTYgNC04bTMgMTYgOS00Ii8+CiAgPC9nPgo8L3N2Zz4K",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1798286489,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/dsh-local-dictation",
+            "commit": "3b700dbecd7c0ea078c161ea49c4b5b652771d25"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-local-dictation",
+      "title": {
+        "zh": "本地听写（旧版）",
+        "en": "Local Dictation (Legacy)"
+      },
+      "description": {
+        "zh": "升级前请备份配置和本地数据，移除旧包后再安装「一起听写」。",
+        "en": "Back up local data and remove this package before installing Dictate Together."
       },
       "author": "ChosenEcho",
       "homepage": "https://github.com/ChosenEcho/dsh-local-dictation#readme",
@@ -831,16 +874,16 @@
       ]
     },
     {
-      "name": "dsh-clarify",
+      "name": "dsh-clarify-together",
       "title": {
-        "de": "Anfrage präzisieren",
-        "en": "Clarify request",
-        "es": "Aclarar la solicitud",
-        "fr": "Préciser la demande",
-        "ja": "依頼内容の確認",
-        "pt": "Esclarecer pedido",
-        "ru": "Уточнение запроса",
-        "zh": "澄清需求"
+        "de": "Gemeinsam klären",
+        "en": "Clarify Together",
+        "es": "Aclarar juntos",
+        "fr": "Clarifier ensemble",
+        "ja": "一緒に明確化",
+        "pt": "Esclarecer juntos",
+        "ru": "Уточняем вместе",
+        "zh": "一起说清"
       },
       "description": {
         "de": "Beantworte ein paar Fragen, um fehlende Details zu ergänzen. Prüfe den Entwurf und sende ihn, wenn du bereit bist.",
@@ -850,7 +893,38 @@
         "ja": "送信前にいくつかの質問に答えて、下書きに必要な情報を補います。内容を確認してから自分で送信できます。",
         "pt": "Responda a algumas perguntas para completar os detalhes que faltam. Revise o rascunho e envie quando quiser.",
         "ru": "Ответьте на несколько вопросов, чтобы уточнить детали. Проверьте дополненный черновик и отправьте его сами.",
-        "zh": "发送前，让 AI 用几道选择题问清关键细节。回答写回草稿，由你检查后发送。"
+        "zh": "回答几个关键问题，把确认的细节补进草稿。检查后由你发送。"
+      },
+      "author": "ChosenEcho",
+      "homepage": "https://github.com/ChosenEcho/dsh-clarify#readme",
+      "repository": {
+        "url": "https://github.com/ChosenEcho/dsh-clarify"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDk2IDk2IiBmaWxsPSJub25lIj4KICA8dGl0bGU+5r6E5riF6ZyA5rGCIMK3IENsYXJpZnkgcmVxdWVzdDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNsYXJpZnlJbmsiIHgxPSIxNCIgeTE9IjEyIiB4Mj0iODAiIHkyPSI4NSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjNTA1M0ZGIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzQ2NUNGRiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iY2xhcmlmeVllcyIgeDE9IjU0IiB5MT0iNjgiIHgyPSI3NyIgeTI9IjUxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMEUzQTkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBDQUJFIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8ZyBzdHJva2U9InVybCgjY2xhcmlmeUluaykiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik02NSAyOUM2MSAxNyA1MCAxMCAzNiAxMCAxOSAxMCA3IDIxIDcgMzZjMCA4IDQgMTUgMTEgMjBsLTMgMTMgMTUtOCA0IDEiLz4KICAgIDxwYXRoIGQ9Ik0yNiAyOWMuOC01IDUtOCAxMC04IDUuNSAwIDkgMy40IDkgOCAwIDgtMTAgNy0xMCAxNCIgc3Ryb2tlLXdpZHRoPSI0LjYiLz4KICAgIDxjaXJjbGUgY3g9IjM1IiBjeT0iNTEiIHI9IjIuNyIgc3Ryb2tlPSJub25lIiBmaWxsPSIjNEM1N0ZGIi8+CiAgICA8cGF0aCBkPSJNODkgNTljMC0xMi0xMC0yMi0yNC0yMlM0MSA0NyA0MSA1OXMxMCAyMiAyNCAyMmMyIDAgNC0uMiA2LS43TDg0IDg3bC0yLjYtMTEuOEM4NiA3MSA4OSA2NiA4OSA1OVoiLz4KICAgIDxwYXRoIGQ9Im01NCA1OSA3LjUgNy41TDc2IDUyIiBzdHJva2U9InVybCgjY2xhcmlmeVllcykiIHN0cm9rZS13aWR0aD0iNSIvPgogICAgPHBhdGggZD0ibTczIDIwIDMuNS04bTQgMTUgOC00IiBzdHJva2U9IiNGRjc4NjMiLz4KICA8L2c+Cjwvc3ZnPgo=",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "publishTimestamp": 1798286477,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/dsh-clarify",
+            "commit": "0b09da0cc4dd4c0eb854bc68aa66459ddd2679c8"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-clarify",
+      "title": {
+        "zh": "澄清需求（旧版）",
+        "en": "Clarify request (Legacy)"
+      },
+      "description": {
+        "zh": "升级前请备份配置和本地数据，移除旧包后再安装「一起说清」。",
+        "en": "Back up local data and remove this package before installing Clarify Together."
       },
       "author": "ChosenEcho",
       "homepage": "https://github.com/ChosenEcho/dsh-clarify#readme",
