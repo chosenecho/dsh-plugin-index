@@ -1,0 +1,24 @@
+{
+  "dsh-writing-together": {
+    "repo": "write-together",
+    "previous": "dsh-writing"
+  },
+  "dsh-reading-together": {
+    "repo": "read-together",
+    "previous": "dsh-reading"
+  },
+  "dsh-drawing": {
+    "repo": "draw-together"
+  },
+  "dsh-memory-together": {
+    "repo": "memory-together"
+  },
+  "dsh-voice-input-together": {
+    "repo": "dsh-local-dictation",
+    "previous": "dsh-local-dictation"
+  },
+  "dsh-clarify-together": {
+    "repo": "dsh-clarify",
+    "previous": "dsh-clarify"
+  }
+}

@@ -18,7 +18,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -B -m unittest test_sync
-      - name: Check published plugin metadata
+      - name: Select the highest stable GitHub Release for each repository
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -43,6 +43,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          git diff --check -- index.json
           if ! git diff --quiet -- index.json; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
