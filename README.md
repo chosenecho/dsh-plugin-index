@@ -1,6 +1,6 @@
 # 一起试试 · Try Together
 
-「一起试试」是一组面向 DeepSeek Harness 的独立插件，覆盖写作、阅读、绘画、长期记忆与语音输入。每个插件可单独安装、升级和卸载。
+「一起试试」是一组面向 DeepSeek Harness 的独立插件，覆盖写作、阅读、绘画、长期记忆、语音输入与需求澄清。每个插件可单独安装、升级和卸载。
 
 ## 在 DeepSeek Harness 中添加
 
@@ -19,6 +19,7 @@
 
 | 插件 | 方向 | 仓库 |
 | --- | --- | --- |
+| 澄清需求 · Clarify request | 发送前，用几道选择题补全草稿里的关键细节。确认后写回输入框，由你发送。 | [dsh-clarify](https://github.com/chosenecho/dsh-clarify) |
 | 一起写作 · Write Together | 请 AI 起草文章，或选中一段让它润色。你可以直接编辑正文，也能单独撤销 AI 的修改。 | [write-together](https://github.com/ChosenEcho/write-together) |
 | 一起阅读 · Read Together | 与 AI 一起读 PDF。选中原文就能引用、提问或翻译，读到重要的地方可以加书签。 | [read-together](https://github.com/ChosenEcho/read-together) |
 | 一起画画 | 绘画与图形编辑 | [draw-together](https://github.com/ChosenEcho/draw-together) |

@@ -783,22 +783,34 @@
         "zh": "澄清需求"
       },
       "description": {
-        "de": "Beantworte ein paar Fragen, um fehlende Angaben in deinem Entwurf zu ergänzen. Du entscheidest selbst, wann du ihn sendest.",
-        "en": "Answer a few questions to fill in missing details. Review the updated draft before sending it yourself.",
-        "es": "Responde a unas preguntas para completar tu borrador. Revisa los cambios antes de enviar el mensaje. No se envía automáticamente.",
-        "fr": "Répondez à quelques questions pour compléter votre brouillon. Vous pouvez le relire avant de l’envoyer. Aucun envoi automatique.",
-        "ja": "送信前にいくつかの質問に答えて、下書きに足りない情報を補います。更新した下書きは自動送信されません。",
-        "pt": "Responda a algumas perguntas para completar seu rascunho. Revise o resultado antes de enviar. O envio não é automático.",
-        "ru": "Ответьте на несколько вопросов, чтобы дополнить черновик. Проверьте результат перед отправкой. Сообщение не отправляется автоматически.",
-        "zh": "发送前，用几道选择题补全草稿中的关键信息。确认后写回输入框，不自动发送。"
+        "de": "Beantworte ein paar Fragen, um fehlende Details zu ergänzen. Prüfe den Entwurf und sende ihn, wenn du bereit bist.",
+        "en": "Answer a few questions about missing details. Review the revised draft and send it when you’re ready.",
+        "es": "Responde a unas preguntas para completar los detalles que faltan. Revisa el borrador y envíalo cuando quieras.",
+        "fr": "Répondez à quelques questions pour préciser votre demande. Relisez le brouillon avant de l’envoyer.",
+        "ja": "送信前にいくつかの質問に答えて、下書きに必要な情報を補います。内容を確認してから自分で送信できます。",
+        "pt": "Responda a algumas perguntas para completar os detalhes que faltam. Revise o rascunho e envie quando quiser.",
+        "ru": "Ответьте на несколько вопросов, чтобы уточнить детали. Проверьте дополненный черновик и отправьте его сами.",
+        "zh": "发送前，让 AI 用几道选择题问清关键细节。回答写回草稿，由你检查后发送。"
       },
       "author": "ChosenEcho",
       "homepage": "https://github.com/ChosenEcho/dsh-clarify#readme",
       "repository": {
         "url": "https://github.com/ChosenEcho/dsh-clarify"
       },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8IS0tIE9yaWdpbmFsICJjaG9pY2UgYnViYmxlIjogYSBzcGVlY2ggYnViYmxlIGhvbGRpbmcgdHdvIG9wdGlvbiByb3dzOyB0aGUgZmlyc3QgaXMgc2VsZWN0ZWQuIC0tPgogIDxyZWN0IHg9IjQiIHk9IjYiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyMSIgcng9IjciIGZpbGw9InVybCgjZHNoQ2xhcmlmeUNob2ljZUJnKSIvPgogIDxwYXRoIGQ9Ik0xMS41IDI1LjggOS4zIDMyLjFjLS4zLjkuNyAxLjYgMS41IDEuMWw4LTUuNnoiIGZpbGw9InVybCgjZHNoQ2xhcmlmeUNob2ljZUJnKSIvPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iMTIuNiIgcj0iMi4zIiBmaWxsPSIjRkZGRkZGIi8+CiAgPHBhdGggZD0iTTE3IDEyLjZoMTAiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iMTguNiIgcj0iMi4xIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS1vcGFjaXR5PSIwLjciIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgPHBhdGggZD0iTTE3IDE4LjZoNyIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utb3BhY2l0eT0iMC42NSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkc2hDbGFyaWZ5Q2hvaWNlQmciIHgxPSIxMiIgeTE9IjYiIHgyPSIyNCIgeTI9IjMzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM1QjlCRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMkU1OUQ5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KPC9zdmc+Cg==",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDk2IDk2IiBmaWxsPSJub25lIj4KICA8dGl0bGU+5r6E5riF6ZyA5rGCIMK3IENsYXJpZnkgcmVxdWVzdDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNsYXJpZnlJbmsiIHgxPSIxNCIgeTE9IjEyIiB4Mj0iODAiIHkyPSI4NSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjNTA1M0ZGIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzQ2NUNGRiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iY2xhcmlmeVllcyIgeDE9IjU0IiB5MT0iNjgiIHgyPSI3NyIgeTI9IjUxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMEUzQTkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBDQUJFIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8ZyBzdHJva2U9InVybCgjY2xhcmlmeUluaykiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik02NSAyOUM2MSAxNyA1MCAxMCAzNiAxMCAxOSAxMCA3IDIxIDcgMzZjMCA4IDQgMTUgMTEgMjBsLTMgMTMgMTUtOCA0IDEiLz4KICAgIDxwYXRoIGQ9Ik0yNiAyOWMuOC01IDUtOCAxMC04IDUuNSAwIDkgMy40IDkgOCAwIDgtMTAgNy0xMCAxNCIgc3Ryb2tlLXdpZHRoPSI0LjYiLz4KICAgIDxjaXJjbGUgY3g9IjM1IiBjeT0iNTEiIHI9IjIuNyIgc3Ryb2tlPSJub25lIiBmaWxsPSIjNEM1N0ZGIi8+CiAgICA8cGF0aCBkPSJNODkgNTljMC0xMi0xMC0yMi0yNC0yMlM0MSA0NyA0MSA1OXMxMCAyMiAyNCAyMmMyIDAgNC0uMiA2LS43TDg0IDg3bC0yLjYtMTEuOEM4NiA3MSA4OSA2NiA4OSA1OVoiLz4KICAgIDxwYXRoIGQ9Im01NCA1OSA3LjUgNy41TDc2IDUyIiBzdHJva2U9InVybCgjY2xhcmlmeVllcykiIHN0cm9rZS13aWR0aD0iNSIvPgogICAgPHBhdGggZD0ibTczIDIwIDMuNS04bTQgMTUgOC00IiBzdHJva2U9IiNGRjc4NjMiLz4KICA8L2c+Cjwvc3ZnPgo=",
       "versions": [
+        {
+          "version": "1.2.1",
+          "publishTimestamp": 1798252465,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/dsh-clarify",
+            "commit": "c0c3fe780a1e178c241d1e187261720caca9eeea"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        },
         {
           "version": "1.2.0",
           "publishTimestamp": 1798251957,
