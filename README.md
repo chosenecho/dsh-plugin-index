@@ -2,6 +2,8 @@
 
 「一起试试」是一组面向 DeepSeek Harness 的独立插件，覆盖写作、阅读、绘画、长期记忆、语音输入与需求澄清。每个插件可单独安装、升级和卸载。
 
+当前六款插件的最新版本支持 DeepSeek Harness `0.3.0-rc.1` 至 `0.3.0-rc.5`。历史版本的兼容范围见 [index.json](index.json) 中各版本的 `engines.dsh`。
+
 ## 在 DeepSeek Harness 中添加
 
 1. 在设置的 Experimental plugins 中启用 Custom plugin indexes。

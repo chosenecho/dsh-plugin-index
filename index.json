@@ -9,6 +9,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.5.1",
+          "publishTimestamp": 1798283286,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/write-together",
+            "commit": "55572d541d19e0a9ab8d720d89f2513500d7ed84"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5"
+          }
+        },
+        {
           "version": "0.5.0",
           "publishTimestamp": 1798201005,
           "source": {
@@ -227,6 +239,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.4.1",
+          "publishTimestamp": 1798283288,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/read-together",
+            "commit": "ba5ce0da6eabb1ea5c366d51ceb6c89bc44462f3"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5"
+          }
+        },
+        {
           "version": "0.4.0",
           "publishTimestamp": 1798199348,
           "source": {
@@ -408,6 +432,18 @@
       "homepage": "https://github.com/ChosenEcho/draw-together#readme",
       "author": "ChosenEcho",
       "versions": [
+        {
+          "version": "0.4.4",
+          "publishTimestamp": 1798283289,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/draw-together",
+            "commit": "74e699ebfe0a55401d6dcbaaa56bdb90723c5dfe"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5"
+          }
+        },
         {
           "version": "0.4.3",
           "publishTimestamp": 1798199139,
@@ -608,6 +644,18 @@
       "author": "ChosenEcho",
       "versions": [
         {
+          "version": "0.3.2",
+          "publishTimestamp": 1798283291,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/memory-together",
+            "commit": "0a920bdebcd68a6b9b36fe99c7e2a2db4c7ff7b5"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5"
+          }
+        },
+        {
           "version": "0.3.1",
           "publishTimestamp": 1798198908,
           "source": {
@@ -721,6 +769,18 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDk2IDk2IiBmaWxsPSJub25lIj4KICA8dGl0bGU+5pys5Zyw5ZCs5YaZIMK3IExvY2FsIERpY3RhdGlvbjwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InZvaWNlIiB4MT0iMjYiIHkxPSIyMiIgeDI9IjY2IiB5Mj0iODAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzUwNTNGRiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0NjVDRkYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImxldmVsIiB4MT0iNDYiIHkxPSIyMiIgeDI9IjQ2IiB5Mj0iNTAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAwRTNBOSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMENBQkUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxnIHN0cm9rZT0idXJsKCN2b2ljZSkiIHN0cm9rZS13aWR0aD0iNC40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE2IDQ0YTMwIDMwIDAgMCAwIDYwIDBNNDYgNzR2MTNNMzIgODdoMjgiLz4KICAgIDxyZWN0IHg9IjI3IiB5PSI5IiB3aWR0aD0iMzgiIGhlaWdodD0iNTQiIHJ4PSIxOSIvPgogICAgPHBhdGggc3Ryb2tlPSJ1cmwoI2xldmVsKSIgZD0iTTM3IDMzdjhtOS0xN3YyNG05LTE5djE0Ii8+CiAgICA8cGF0aCBzdHJva2U9IiNGRjc4NjMiIGQ9Im03MiAxNiA0LThtMyAxNiA5LTQiLz4KICA8L2c+Cjwvc3ZnPgo=",
       "versions": [
         {
+          "version": "0.2.3",
+          "publishTimestamp": 1798283293,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/dsh-local-dictation",
+            "commit": "c34d7f32e6e6898d7dbf048ae0823f0df45960db"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5"
+          }
+        },
+        {
           "version": "0.2.2",
           "publishTimestamp": 1798202044,
           "source": {
@@ -799,6 +859,18 @@
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDk2IDk2IiBmaWxsPSJub25lIj4KICA8dGl0bGU+5r6E5riF6ZyA5rGCIMK3IENsYXJpZnkgcmVxdWVzdDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNsYXJpZnlJbmsiIHgxPSIxNCIgeTE9IjEyIiB4Mj0iODAiIHkyPSI4NSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjNTA1M0ZGIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzQ2NUNGRiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iY2xhcmlmeVllcyIgeDE9IjU0IiB5MT0iNjgiIHgyPSI3NyIgeTI9IjUxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMEUzQTkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBDQUJFIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8ZyBzdHJva2U9InVybCgjY2xhcmlmeUluaykiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik02NSAyOUM2MSAxNyA1MCAxMCAzNiAxMCAxOSAxMCA3IDIxIDcgMzZjMCA4IDQgMTUgMTEgMjBsLTMgMTMgMTUtOCA0IDEiLz4KICAgIDxwYXRoIGQ9Ik0yNiAyOWMuOC01IDUtOCAxMC04IDUuNSAwIDkgMy40IDkgOCAwIDgtMTAgNy0xMCAxNCIgc3Ryb2tlLXdpZHRoPSI0LjYiLz4KICAgIDxjaXJjbGUgY3g9IjM1IiBjeT0iNTEiIHI9IjIuNyIgc3Ryb2tlPSJub25lIiBmaWxsPSIjNEM1N0ZGIi8+CiAgICA8cGF0aCBkPSJNODkgNTljMC0xMi0xMC0yMi0yNC0yMlM0MSA0NyA0MSA1OXMxMCAyMiAyNCAyMmMyIDAgNC0uMiA2LS43TDg0IDg3bC0yLjYtMTEuOEM4NiA3MSA4OSA2NiA4OSA1OVoiLz4KICAgIDxwYXRoIGQ9Im01NCA1OSA3LjUgNy41TDc2IDUyIiBzdHJva2U9InVybCgjY2xhcmlmeVllcykiIHN0cm9rZS13aWR0aD0iNSIvPgogICAgPHBhdGggZD0ibTczIDIwIDMuNS04bTQgMTUgOC00IiBzdHJva2U9IiNGRjc4NjMiLz4KICA8L2c+Cjwvc3ZnPgo=",
       "versions": [
+        {
+          "version": "1.2.2",
+          "publishTimestamp": 1798283295,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ChosenEcho/dsh-clarify",
+            "commit": "437b31757bddc3296c9404f2046a33767ff1e3bd"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5"
+          }
+        },
         {
           "version": "1.2.1",
           "publishTimestamp": 1798252465,
