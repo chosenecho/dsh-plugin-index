@@ -17,8 +17,8 @@ jobs:
           node-version: 24
       - run: npm install --no-save --ignore-scripts @deepseek-ai/dsh-plugin-market-index@0.3.0-rc.3
       - run: node validate.mjs
-      - run: python3 -B -m unittest test_sync
-      - name: Verify versions, release commits and DSH compatibility
+      - run: python3 -B -m unittest discover
+      - name: Verify series directory, release commits, archives and DSH compatibility
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -B sync.py --check

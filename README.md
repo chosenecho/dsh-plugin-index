@@ -36,16 +36,18 @@ Harness 按包名识别更新。索引移除旧条目后，已安装的旧包仍
 | --- | --- | --- |
 | 一起写作 | `dsh-writing` | `dsh-writing-together` |
 | 一起阅读 | `dsh-reading` | `dsh-reading-together` |
+| 一起画画 | `dsh-drawing` | `dsh-drawing-together` |
 | 一起说清 | `dsh-clarify` | `dsh-clarify-together` |
 | 一起听写 | `dsh-local-dictation` | `dsh-voice-input-together` |
 
-在发现页确认新包可用，保存未完成的文稿，备份配置和听写模型。停用并移除对应旧包，重启 Harness 后安装新包，核对文稿、书签与模型。请勿同时启用新旧包。历史版本和标签保留在各插件的 GitHub Releases 中。
+在发现页确认新包可用，保存文稿和画布，备份配置和听写模型，保留原工作区的 SVG 及本地绘画数据。停用并移除对应旧包，重启 Harness 后安装新包，核对文稿、书签、画布与模型。请勿同时启用新旧包。历史版本和标签保留在各插件的 GitHub Releases 中。
 
 ## 自动同步
 
 GitHub Actions 每小时第 17、47 分钟定时检查六个仓库。需要立即同步时，在 Actions → Sync plugin index 中选择 Run workflow。GitHub 定时调度可能延迟。同步只更新目录，已安装插件由用户决定何时升级。
 
-- [登记表](registry.json)指定六个有效包名、来源仓库和已经替换的旧包。以后更名时，先发布新包，再更新登记表、迁移说明和展示信息，检查新条目后移除旧包入口。
+- [登记表](registry.json)指定六个有效包名、来源仓库和已经替换的旧包。以后更名时，同步更新系列目录、独立包名名单、登记表和迁移说明，发布新包后执行同步，检查新条目后移除旧包入口。
+- [独立校验](release_checks.py)要求正式包名与系列公开目录中的仓库配对一致。每个 Release 只允许一个同名同版本的 `.tgz`，核对 GitHub 资产 SHA-256 及归档中的包名、版本和 DSH 兼容范围。校验时不运行包内代码。正式发布前请先向草稿上传完整资产。
 - [同步脚本](sync.py)读取各仓库已公开的正式 Release，按主、次、修订版本号数值选择最高版本。接受 `v1.2.3` 或 `1.2.3`，跳过草稿和预发布。只推送 main 或标签不会触发上架。
 - 正式版标签解析到完整提交 SHA，读取该提交的 `package.json` 核对包名、版本和 DSH 兼容声明。每个仓库保留一个条目，每个条目只保留一个版本。新版本使用发行时间，同版保留已收录的时间。
 - 任何仓库查询失败、同版标签移向不同提交、版本倒退或元数据冲突时停止同步，保留原索引。同步工作流在提交前运行解析校验。main 推送和 PR 还会在线核对正式发行记录。
@@ -55,7 +57,7 @@ GitHub Actions 每小时第 17、47 分钟定时检查六个仓库。需要立�
 在独立副本的仓库根目录运行。索引仓没有自己的 `package.json`，请显式指定安装目录。
 
 ```sh
-python -B -m unittest test_sync
+python -B -m unittest discover
 npm install --prefix . --no-save --ignore-scripts @deepseek-ai/dsh-plugin-market-index@0.3.0-rc.3
 node validate.mjs
 ```

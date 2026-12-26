@@ -7,8 +7,9 @@
     "repo": "read-together",
     "previous": "dsh-reading"
   },
-  "dsh-drawing": {
-    "repo": "draw-together"
+  "dsh-drawing-together": {
+    "repo": "draw-together",
+    "previous": "dsh-drawing"
   },
   "dsh-memory-together": {
     "repo": "memory-together"

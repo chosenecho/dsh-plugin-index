@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import subprocess
 
+from release_checks import check_archive, check_directory, check_registry
+
 
 def api(path):
     return json.loads(subprocess.check_output(['gh', 'api', path], timeout=30))
@@ -19,6 +21,7 @@ def stable(version):
 
 
 REGISTRY = json.loads(Path(__file__).with_name('registry.json').read_bytes())
+check_registry(REGISTRY)
 RENAMES = {spec['previous']: name for name, spec in REGISTRY.items() if 'previous' in spec}
 REPOSITORIES = {name: spec['repo'] for name, spec in REGISTRY.items()}
 REPOSITORIES.update({old: REPOSITORIES[new] for old, new in RENAMES.items()})
@@ -95,6 +98,7 @@ def update(plugin, get=api):
     engine = pkg.get('engines', {}).get('dsh')
     if not isinstance(engine, str) or not engine.strip():
         raise ValueError('Missing Harness compatibility for ' + name)
+    check_archive(repo, release, pkg)
     if version == current['version']:
         if (sha != current['source']['commit'] or name != pkg['name']
                 or current['engines']['dsh'] != engine):
@@ -117,6 +121,7 @@ def validate(plugins):
 
 
 def sync(path, get=api, *, check=False):
+    check_directory(REGISTRY, get)
     index = json.loads(path.read_bytes())
     plugins = latest_only(index['plugins'])
     for plugin in plugins:

@@ -23,6 +23,10 @@ def release(tag='v1.10.0', **data):
 
 class SyncTest(unittest.TestCase):
     def setUp(self):
+        for target in ('sync.check_archive', 'sync.check_directory'):
+            mock_check = patch(target)
+            mock_check.start()
+            self.addCleanup(mock_check.stop)
         self.plugin = entry()
         self.pkg = dict(name=self.plugin['name'], version='1.10.0', engines=dict(dsh='>=0.3.0'))
         self.tag = 'v1.10.0'

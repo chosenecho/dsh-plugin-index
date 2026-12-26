@@ -71,12 +71,12 @@
       "author": "ChosenEcho",
       "versions": [
         {
-          "version": "0.4.4",
-          "publishTimestamp": 1798283289,
+          "version": "0.5.0",
+          "publishTimestamp": 1798289322,
           "source": {
             "type": "git",
             "url": "https://github.com/ChosenEcho/draw-together",
-            "commit": "74e699ebfe0a55401d6dcbaaa56bdb90723c5dfe"
+            "commit": "5fe0c5ab0f171d98055d76adabbd4d36bbf15562"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <=0.3.0-rc.5"
@@ -91,7 +91,7 @@
         "zh": "一起画画",
         "en": "Draw Together"
       },
-      "name": "dsh-drawing",
+      "name": "dsh-drawing-together",
       "icon": "https://raw.githubusercontent.com/ChosenEcho/draw-together/main/icons/icon.png"
     },
     {
