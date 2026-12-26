@@ -2,20 +2,23 @@
 
 这里维护 DeepSeek Harness 的插件安装来源。收录范围见本仓 [index.json](index.json)，正式系列成员见[一起试试](https://github.com/ChosenEcho/try-together)。各插件可以独立安装、升级和卸载。
 
+[安装、升级与卸载](https://github.com/ChosenEcho/try-together/blob/main/document/install.md) · [数据与隐私](https://github.com/ChosenEcho/try-together/blob/main/document/privacy.md) · [常见问题](https://github.com/ChosenEcho/try-together/blob/main/document/faq.md) · [反馈问题](https://github.com/ChosenEcho/try-together/issues/new/choose)
+
 ## 在 DeepSeek Harness 中添加
 
-1. 在设置的 Experimental plugins 中启用 Custom plugin indexes。
-2. 打开 Plugins → Discover → Add index source。
-3. 添加 https://chosenecho.github.io/dsh-plugin-index/index.json。
-4. 在插件发现页选择需要的插件并确认安装。
+1. 在「设置 → 实验性插件」中启用「自定义插件索引」。
+2. 打开「插件 → 发现 → 添加索引源」，粘贴下方地址并添加。
+3. 搜索需要的插件，确认来源、包名和兼容范围，安装并启用。保存当前工作后完整重启 DSH。
+
+```text
+https://chosenecho.github.io/dsh-plugin-index/index.json
+```
 
 插件安装后以 Harness 权限运行，请只安装你信任的来源。
 
 ## 插件与源码仓
 
-![系列早期图标原稿](icons/source.png)
-
-写作、阅读与绘画使用原稿下排的配色。一起听写使用内嵌的波形图标。
+六个插件可以独立安装。一起听写仅支持 Windows x64 Desktop，首次下载语音模型约 615 MB。
 
 | 插件 | 方向 | 仓库 |
 | --- | --- | --- |
@@ -40,7 +43,9 @@ Harness 按包名识别更新。索引移除旧条目后，已安装的旧包仍
 | 一起说清 | `dsh-clarify` | `dsh-clarify-together` |
 | 一起听写 | `dsh-local-dictation` | `dsh-voice-input-together` |
 
-在发现页确认新包可用，保存文稿和画布，备份配置和听写模型，保留原工作区的 SVG 及本地绘画数据。停用并移除对应旧包，重启 Harness 后安装新包，核对文稿、书签、画布与模型。请勿同时启用新旧包。历史版本和标签保留在各插件的 GitHub Releases 中。
+在发现页确认新包可用，保存文稿和画布，备份配置和工作区。听写的模型若在插件目录中，先将整个模型目录复制到插件以外的位置。停用并移除对应旧包，重启 Harness 后安装新包，核对文稿、书签、画布与模型。请勿同时启用新旧包。历史版本和标签保留在各插件的 GitHub Releases 中。
+
+一起记忆与旧 `dsh-explore-together` 分开存储。先停用 Explore，保留原数据。一起记忆不会自动迁移其内容。
 
 ## 自动同步
 
